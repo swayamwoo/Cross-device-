@@ -3,7 +3,7 @@
         "iconUrl": "https://clouding.vn/wp-content/uploads/2022/10/cropped-Cloud-Services-192x192.png",
         "apiVersion": 1,
         "repositoryUrl": "https://t.me/cloudstream_extension_vn",
-        "fileSize": 40595,
+        "fileSize": 36454,
         "status": 1,
         "authors": [
             "anhdaden"
@@ -18,7 +18,7 @@
         "iconUrl": "https://play-lh.googleusercontent.com/TOTj0uMWp7cXkjXDXkcTZnPigUmpLRRiH956lHRJxStlY7ucxmtwMs_Kr2wOWYm0fSY=w240-h480-rw",
         "apiVersion": 1,
         "repositoryUrl": "https://t.me/cloudstream_extension_vn",
-        "fileSize": 88904,
+        "fileSize": 89934,
         "status": 1,
         "authors": [
             "anhdaden"
@@ -30,7 +30,7 @@
         ],
         "version": 19,
         "internalName": "FshareProvider",
-        "description": "C\u1ea7n \u0111\u0103ng nh\u1eadp t\u00e0i kho\u1ea3n Fshare Vip v\u00e0 d\u00f9ng VLC \u0111\u1ec3 ph\u00e1t",
+        "description": "Download FullHD, 2K, 4K with Fshare Vip account",
         "url": "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/FshareProvider.cs3",
         "name": "FshareProvider"
     },
@@ -56,7 +56,7 @@
         "iconUrl": "https://monplayer.org/images/favicon.ico",
         "apiVersion": 1,
         "repositoryUrl": "https://t.me/cloudstream_extension_vn",
-        "fileSize": 44229,
+        "fileSize": 42701,
         "status": 1,
         "authors": [
             "anhdaden"
@@ -64,7 +64,7 @@
         "tvTypes": [
             "Others"
         ],
-        "version": 2,
+        "version": 3,
         "internalName": "MonPlayerProvider",
         "description": "C\u1ea7n nh\u1eadp link MonPlayer (https://xem.pro) \u0111\u1ec3 xem",
         "url": "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/MonPlayerProvider.cs3",
@@ -74,7 +74,7 @@
         "iconUrl": "https://www.google.com/s2/favicons?domain=uncutmaza.cc&sz=%size%",
         "apiVersion": 1,
         "repositoryUrl": "https://t.me/cloudstream_extension_vn",
-        "fileSize": 179540,
+        "fileSize": 175181,
         "status": 1,
         "authors": [
             "anhdaden",
@@ -87,7 +87,7 @@
         ],
         "version": 18,
         "internalName": "ViStreamProvider",
-        "description": "Movies and Series up to 4K download from torrent and cloud driver",
+        "description": "Download FullHD, 2K, 4K from torrent and cloud driver",
         "url": "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/ViStreamProvider.cs3",
         "name": "ViStreamProvider"
     }
