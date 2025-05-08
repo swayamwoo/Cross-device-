@@ -18,7 +18,7 @@
         "iconUrl": "https://play-lh.googleusercontent.com/TOTj0uMWp7cXkjXDXkcTZnPigUmpLRRiH956lHRJxStlY7ucxmtwMs_Kr2wOWYm0fSY=w240-h480-rw",
         "apiVersion": 1,
         "repositoryUrl": "https://t.me/cloudstream_extension_vn",
-        "fileSize": 101989,
+        "fileSize": 101990,
         "status": 1,
         "authors": [
             "anhdaden"
@@ -28,7 +28,7 @@
             "TvSeries",
             "Movie"
         ],
-        "version": 23,
+        "version": 24,
         "internalName": "FshareProvider",
         "description": "Download FullHD, 2K, 4K with Fshare Vip account",
         "url": "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/FshareProvider.cs3",
@@ -56,7 +56,7 @@
         "iconUrl": "https://monplayer.org/images/favicon.ico",
         "apiVersion": 1,
         "repositoryUrl": "https://t.me/cloudstream_extension_vn",
-        "fileSize": 47415,
+        "fileSize": 57290,
         "status": 1,
         "authors": [
             "anhdaden"
@@ -64,7 +64,7 @@
         "tvTypes": [
             "Others"
         ],
-        "version": 6,
+        "version": 7,
         "internalName": "MonPlayerProvider",
         "description": "C\u1ea7n nh\u1eadp link MonPlayer (https://xem.pro) \u0111\u1ec3 xem",
         "url": "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/MonPlayerProvider.cs3",
