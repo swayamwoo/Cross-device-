@@ -3,7 +3,7 @@
         "iconUrl": "https://clouding.vn/wp-content/uploads/2022/10/cropped-Cloud-Services-192x192.png",
         "apiVersion": 1,
         "repositoryUrl": "https://gitlab.com/tearrs/cloudstream-vietnamese",
-        "fileSize": 37530,
+        "fileSize": 37592,
         "status": 1,
         "authors": [
             "anhdaden", "RowdyRushya"
@@ -56,7 +56,7 @@
         "iconUrl": "https://monplayer.org/images/favicon.ico",
         "apiVersion": 1,
         "repositoryUrl": "https://gitlab.com/tearrs/cloudstream-vietnamese",
-        "fileSize": 57290,
+        "fileSize": 56780,
         "status": 1,
         "authors": [
             "anhdaden"
@@ -74,7 +74,7 @@
         "iconUrl": "https://www.google.com/s2/favicons?domain=uncutmaza.cc&sz=%size%",
         "apiVersion": 1,
         "repositoryUrl": "https://gitlab.com/tearrs/cloudstream-vietnamese",
-        "fileSize": 189903,
+        "fileSize": 185380,
         "status": 1,
         "authors": [
             "anhdaden",
@@ -85,7 +85,7 @@
             "Anime",
             "Movie"
         ],
-        "version": 23,
+        "version": 24,
         "internalName": "ViStreamProvider",
         "description": "Download FullHD, 2K, 4K from torrent and cloud driver",
         "url": "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/ViStreamProvider.cs3",
