@@ -56,7 +56,7 @@
         "iconUrl": "https://monplayer.org/images/favicon.ico",
         "apiVersion": 1,
         "repositoryUrl": "https://gitlab.com/tearrs/cloudstream-vietnamese",
-        "fileSize": 56780,
+        "fileSize": 48929,
         "status": 1,
         "authors": [
             "anhdaden"
@@ -64,9 +64,9 @@
         "tvTypes": [
             "Others"
         ],
-        "version": 7,
+        "version": 8,
         "internalName": "MonPlayerProvider",
-        "description": "Add sẵn các link còn dùng được trong monplayer",
+        "description": "Dùng được những link ghim trên nhóm tele hoặc discord",
         "url": "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/MonPlayerProvider.cs3",
         "name": "MonPlayerProvider"
     },
