@@ -18,7 +18,7 @@
         "iconUrl": "https://play-lh.googleusercontent.com/TOTj0uMWp7cXkjXDXkcTZnPigUmpLRRiH956lHRJxStlY7ucxmtwMs_Kr2wOWYm0fSY=w240-h480-rw",
         "apiVersion": 1,
         "repositoryUrl": "https://gitlab.com/tearrs/cloudstream-vietnamese",
-        "fileSize": 104606,
+        "fileSize": 104819,
         "status": 1,
         "authors": [
             "anhdaden"
@@ -28,7 +28,7 @@
             "TvSeries",
             "Movie"
         ],
-        "version": 26,
+        "version": 27,
         "internalName": "FshareProvider",
         "description": "Download FullHD, 2K, 4K with Fshare Vip account",
         "url": "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/FshareProvider.cs3",
