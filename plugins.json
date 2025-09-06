@@ -3,12 +3,12 @@
         "iconUrl": "https://clouding.vn/wp-content/uploads/2022/10/cropped-Cloud-Services-192x192.png",
         "apiVersion": 1,
         "repositoryUrl": "https://gitlab.com/tearrs/cloudstream-vietnamese",
-        "fileSize": 39768,
+        "fileSize": 43127,
         "status": 1,
         "authors": [
             "anhdaden", "RowdyRushya"
         ],
-        "version": 6,
+        "version": 7,
         "internalName": "SyncProvider",
         "description": "\u0110\u1ed3ng b\u1ed9 c\u00e0i \u0111\u1eb7t v\u00e0 l\u1ecbch s\u1eed xem gi\u1eefa c\u00e1c thi\u1ebft b\u1ecb",
         "url": "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/SyncProvider.cs3",
@@ -18,7 +18,7 @@
         "iconUrl": "https://play-lh.googleusercontent.com/TOTj0uMWp7cXkjXDXkcTZnPigUmpLRRiH956lHRJxStlY7ucxmtwMs_Kr2wOWYm0fSY=w240-h480-rw",
         "apiVersion": 1,
         "repositoryUrl": "https://gitlab.com/tearrs/cloudstream-vietnamese",
-        "fileSize": 104819,
+        "fileSize": 104859,
         "status": 1,
         "authors": [
             "anhdaden"
@@ -38,7 +38,7 @@
         "iconUrl": "https://www.shutterstock.com/image-vector/iptv-vector-line-icon-ip-260nw-1841427610.jpg",
         "apiVersion": 1,
         "repositoryUrl": "https://gitlab.com/tearrs/cloudstream-vietnamese",
-        "fileSize": 31061,
+        "fileSize": 30703,
         "status": 1,
         "authors": [
             "anhdaden"
@@ -56,7 +56,7 @@
         "iconUrl": "https://monplayer.org/images/favicon.ico",
         "apiVersion": 1,
         "repositoryUrl": "https://gitlab.com/tearrs/cloudstream-vietnamese",
-        "fileSize": 49333,
+        "fileSize": 48930,
         "status": 1,
         "authors": [
             "anhdaden"
@@ -66,7 +66,7 @@
         ],
         "version": 8,
         "internalName": "MonPlayerProvider",
-        "description": "Dùng được những link ghim trên nhóm tele hoặc discord",
+        "description": "Dùng được những link ghim trên nhóm tele",
         "url": "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/MonPlayerProvider.cs3",
         "name": "MonPlayerProvider"
     },
@@ -74,7 +74,7 @@
         "iconUrl": "https://www.google.com/s2/favicons?domain=uncutmaza.cc&sz=%size%",
         "apiVersion": 1,
         "repositoryUrl": "https://gitlab.com/tearrs/cloudstream-vietnamese",
-        "fileSize": 174504,
+        "fileSize": 174801,
         "status": 1,
         "authors": [
             "anhdaden",
@@ -95,7 +95,7 @@
         "iconUrl": "https://play-lh.googleusercontent.com/gMB8Eq9g9Uq6CXiOHcqatXpx-6HTexAzcQibTgpqAE756Fnt1Jyyp0j7S3UDKPztkA=w480-h960-rw",
         "apiVersion": 1,
         "repositoryUrl": "https://gitlab.com/tearrs/cloudstream-vietnamese",
-        "fileSize": 28997,
+        "fileSize": 28540,
         "status": 1,
         "authors": [
             "anhdaden"
