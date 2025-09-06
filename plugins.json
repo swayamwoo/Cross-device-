@@ -8,7 +8,7 @@
         "authors": [
             "anhdaden", "RowdyRushya"
         ],
-        "version": 7,
+        "version": 8,
         "internalName": "SyncProvider",
         "description": "\u0110\u1ed3ng b\u1ed9 c\u00e0i \u0111\u1eb7t v\u00e0 l\u1ecbch s\u1eed xem gi\u1eefa c\u00e1c thi\u1ebft b\u1ecb",
         "url": "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/SyncProvider.cs3",
