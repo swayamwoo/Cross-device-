@@ -108,5 +108,26 @@
         "description": "C\u1ea7n nh\u1eadp link Xtream IPTV, t\u00e0i kho\u1ea3n v\u00e0 m\u1eadt kh\u1ea9u \u0111\u1ec3 xem",
         "url": "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/XtreamIPTVProvider.cs3",
         "name": "XtreamIPTVProvider"
+    },
+    {
+        "iconUrl": "https://www.stremio.com/website/favicon.ico",
+        "apiVersion": 1,
+        "repositoryUrl": "https://codeberg.org/frezza147/test",
+        "fileSize": 93129,
+        "status": 1,
+        "authors": [
+            "anhdaden",
+            "hexated"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Anime",
+            "Movie"
+        ],
+        "version": 1,
+        "internalName": "StremioProvider",
+        "description": "Addon use Streamio",
+        "url": "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/StremioProvider.cs3",
+        "name": "StremioProvider"
     }
 ]
