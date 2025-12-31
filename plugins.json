@@ -113,7 +113,7 @@
         "iconUrl": "https://www.stremio.com/website/favicon.ico",
         "apiVersion": 1,
         "repositoryUrl": "https://codeberg.org/frezza147/test",
-        "fileSize": 98331,
+        "fileSize": 100493,
         "status": 1,
         "authors": [
             "anhdaden",
@@ -124,7 +124,7 @@
             "Anime",
             "Movie"
         ],
-        "version": 2,
+        "version": 3,
         "internalName": "StremioProvider",
         "description": "Addon use Streamio",
         "url": "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/StremioProvider.cs3",
