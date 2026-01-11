@@ -74,7 +74,7 @@
         "iconUrl": "https://www.google.com/s2/favicons?domain=uncutmaza.cc&sz=%size%",
         "apiVersion": 1,
         "repositoryUrl": "https://gitlab.com/tearrs/cloudstream-vietnamese",
-        "fileSize": 178038,
+        "fileSize": 172909,
         "status": 1,
         "authors": [
             "anhdaden",
@@ -85,7 +85,7 @@
             "Anime",
             "Movie"
         ],
-        "version": 30,
+        "version": 31,
         "internalName": "ViStreamProvider",
         "description": "Download FullHD, 2K, 4K from torrent and cloud driver",
         "url": "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/ViStreamProvider.cs3",
@@ -113,7 +113,7 @@
         "iconUrl": "https://www.stremio.com/website/favicon.ico",
         "apiVersion": 1,
         "repositoryUrl": "https://codeberg.org/frezza147/test",
-        "fileSize": 100493,
+        "fileSize": 101176,
         "status": 1,
         "authors": [
             "anhdaden",
@@ -124,7 +124,7 @@
             "Anime",
             "Movie"
         ],
-        "version": 3,
+        "version": 4,
         "internalName": "StremioProvider",
         "description": "Addon use Streamio",
         "url": "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/StremioProvider.cs3",
