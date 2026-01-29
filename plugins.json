@@ -74,7 +74,7 @@
         "iconUrl": "https://www.google.com/s2/favicons?domain=uncutmaza.cc&sz=%size%",
         "apiVersion": 1,
         "repositoryUrl": "https://gitlab.com/tearrs/cloudstream-vietnamese",
-        "fileSize": 172909,
+        "fileSize": 174937,
         "status": 1,
         "authors": [
             "anhdaden",
@@ -85,7 +85,7 @@
             "Anime",
             "Movie"
         ],
-        "version": 31,
+        "version": 32,
         "internalName": "ViStreamProvider",
         "description": "Download FullHD, 2K, 4K from torrent and cloud driver",
         "url": "https://gitlab.com/tearrs/cloudstream-vietnamese/-/raw/main/ViStreamProvider.cs3",
